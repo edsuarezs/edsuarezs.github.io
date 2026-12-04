@@ -8,7 +8,7 @@ DevOps & SRE engineer based in Medellín, Colombia (UTC-5), open to remote roles
 - SETI: Aug 2021 – Nov 2021. AWS migration work spanning project configuration, connectivity and identity.
 - Almícava (Integ.ro): Nov 2020 – Aug 2021. Bash automation, environment setup, production deployments and recovery from backups.
 
-Certifications: AWS Certified Cloud Practitioner; Claude Certified Developer - Foundations (Anthropic).
+Certifications: AWS Certified Cloud Practitioner; Claude Certified Developer - Foundations (Anthropic); ITIL Foundation (Version 5), PeopleCert, issued December 1, 2026 (credential GR428040468ES).
 Coravit: independent ecommerce project built with AI-assisted engineering.
 
 - [Profile](https://edwardsuarez.com/)
@@ -16,3 +16,7 @@ Coravit: independent ecommerce project built with AI-assisted engineering.
 - [Santander case](https://edwardsuarez.com/portfolio-2.html)
 - [Resume](https://edwardsuarez.com/assets/EdwardSuarezResume.pdf)
 - [LinkedIn](https://www.linkedin.com/in/edsuarezs/)
+
+- [ITIL credential verification](https://badges.peoplecert.org/Badge/en/3/D592871D-1C2D-4AE1-80D8-78C98980553E)
+- [AWS migration case](https://edwardsuarez.com/portfolio-1.html)
+- [Chaos engineering case](https://edwardsuarez.com/portfolio-4.html)
