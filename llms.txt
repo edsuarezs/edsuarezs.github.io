@@ -1,17 +1,18 @@
 # Edward Suarez
 
-DevOps & SRE engineer based in Medellín, Colombia (UTC-5), open to remote roles. Technology career since November 2020.
+DevOps & SRE engineer based in Medellín, Colombia (UTC-5), open to remote roles. 6 years in technology: 4+ in production operations and 1.5 in backend development with Go. Technology career since November 2020.
 
-- UST / Banco Santander: Nov 2024 – Present. Production releases, monitoring and Bash automation for incident response at Banco Santander.
-- Pragma / Bancolombia: Aug 2023 – Nov 2024. Automation and implementation of SRE practices for Sucursal Virtual Personas and Mi Bancolombia.
+- UST / Banco Santander: Nov 2024 – Present. Operates banking applications in production: releases, incident response with Bash automation, on-call rotation.
+- Pragma / Bancolombia: Aug 2023 – Nov 2024. Built automation for SRE teams, then coordinated SRE implementations for Sucursal Virtual Personas and Mi Bancolombia.
 - Mercado Libre: Nov 2021 – May 2023. Professional backend development in Go.
 - SETI: Aug 2021 – Nov 2021. AWS migration work spanning project configuration, connectivity and identity.
 - Almícava (Integ.ro): Nov 2020 – Aug 2021. Bash automation, environment setup, production deployments and recovery from backups.
 
-Certifications: AWS Certified Cloud Practitioner; Claude Certified Developer - Foundations (Anthropic); ITIL Foundation (Version 5), PeopleCert, issued December 1, 2026 (credential GR428040468ES).
+Certifications: AWS Certified Cloud Practitioner (Feb 21, 2024 – Feb 21, 2027); Claude Certified Developer - Foundations, Anthropic (Oct 23, 2026 – Oct 23, 2027); ITIL Foundation (Version 5), PeopleCert, Dec 1, 2026 – Dec 1, 2029 (credential GR428040468ES).
 Coravit: independent ecommerce project built with AI-assisted engineering.
 
 - [Profile](https://edwardsuarez.com/)
+- [Profile in Spanish](https://edwardsuarez.com/es/)
 - [Bancolombia case](https://edwardsuarez.com/portfolio-3.html)
 - [Santander case](https://edwardsuarez.com/portfolio-2.html)
 - [Resume](https://edwardsuarez.com/assets/EdwardSuarezResume.pdf)
