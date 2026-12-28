@@ -36,9 +36,11 @@ header.solid{background:rgba(8,9,10,.78);backdrop-filter:blur(18px) saturate(1.2
 header:has(#navlinks.open),body:not(:has(.film)) header{background:var(--black);backdrop-filter:none;border-color:var(--line)}
 header.away:not(:focus-within){transform:translateY(-101%)}
 .navigation{height:var(--bar);display:flex;align-items:center;justify-content:space-between;gap:20px}
-.wordmark{font-size:19px;font-weight:600;font-stretch:115%;letter-spacing:-.02em;white-space:nowrap}
+.wordmark{display:inline-flex;align-items:center;gap:13px;font-size:19px;font-weight:600;font-stretch:115%;letter-spacing:-.02em;white-space:nowrap}
 .wordmark::first-letter,.wordmark{text-transform:capitalize}
+.wordmark b{font-weight:inherit}
 .wordmark span{display:none}
+.mark{display:block;flex:none}
 #navlinks{display:flex;align-items:center;gap:34px;font-size:15px}
 #navlinks a:not(.nav-cv){background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;padding:6px 0;transition:background-size .4s var(--ease)}
 #navlinks a:not(.nav-cv):hover{background-size:100% 1px}
@@ -281,6 +283,8 @@ details[open]::details-content{height:auto}
 }
 @media(max-width:720px){
   .navigation{gap:10px}
+  .navigation .wordmark{min-height:44px}
+  .navigation .wordmark b{display:none}
   .lang{order:0;margin-left:auto;padding:9px 8px;font-size:14px}
   .menu-toggle{display:flex;gap:8px;align-items:center;min-height:44px;padding:8px 10px;border:1px solid rgba(255,255,255,.45);background:none;font-size:15px;cursor:pointer}
   #navlinks{display:none;position:absolute;top:var(--bar);left:0;right:0;background:var(--black);border-bottom:1px solid var(--line);padding:12px 20px 24px;flex-direction:column;align-items:stretch;gap:0}
