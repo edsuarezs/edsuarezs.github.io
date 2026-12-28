@@ -2,7 +2,7 @@
 
 DevOps & SRE engineer based in Medellín, Colombia (UTC-5), open to remote roles. 6 years in technology: 4+ in production operations and 1.5 in backend development with Go. Technology career since November 2020.
 
-- UST / Banco Santander: Nov 2024 – Present. Operates banking applications in production: releases, incident response with Bash automation, on-call rotation.
+- UST: Nov 2024 – Present. Operates applications in production: releases, Bash automation, on-call rotation.
 - Pragma / Bancolombia: Aug 2023 – Nov 2024. Built automation for SRE teams, then coordinated SRE implementations for Sucursal Virtual Personas and Mi Bancolombia.
 - Mercado Libre: Nov 2021 – May 2023. Professional backend development in Go.
 - SETI: Aug 2021 – Nov 2021. AWS migration work spanning project configuration, connectivity and identity.
@@ -14,7 +14,7 @@ Coravit: independent ecommerce project built with AI-assisted engineering.
 - [Profile](https://edwardsuarez.com/)
 - [Profile in Spanish](https://edwardsuarez.com/es/)
 - [Bancolombia case](https://edwardsuarez.com/portfolio-3.html)
-- [Santander case](https://edwardsuarez.com/portfolio-2.html)
+- [Configuration automation case](https://edwardsuarez.com/portfolio-2.html)
 - [Resume](https://edwardsuarez.com/assets/EdwardSuarezResume.pdf)
 - [LinkedIn](https://www.linkedin.com/in/edsuarezs/)
 

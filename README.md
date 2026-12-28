@@ -1,6 +1,6 @@
 # edwardsuarez.com
 
-Personal site of **Edward Suarez** — DevOps & Site Reliability Engineer focused on banking production operations, Bash automation, OpenShift and Dynatrace observability.
+Personal site of **Edward Suarez** — DevOps & Site Reliability Engineer focused on production operations, Bash automation, OpenShift and Dynatrace observability.
 
 🌐 **[edwardsuarez.com](https://edwardsuarez.com)** · 📄 [Resume (PDF)](https://edwardsuarez.com/assets/EdwardSuarezResume.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/edsuarezs/)
 
@@ -8,7 +8,7 @@ Personal site of **Edward Suarez** — DevOps & Site Reliability Engineer focuse
 
 | Case | Stack |
 | --- | --- |
-| [Fixing about 84 deployments with one script, mid-incident](https://edwardsuarez.com/portfolio-2.html) — UST / Banco Santander | Bash, OpenShift, ConfigMaps |
+| [Correcting configuration across about 84 deployments with one script](https://edwardsuarez.com/portfolio-2.html) — UST | Bash, OpenShift, ConfigMaps |
 | [Taking SRE from definition to two banking channels](https://edwardsuarez.com/portfolio-3.html) — Pragma / Bancolombia | Dynatrace, Golden Signals, SLI/SLO, Azure Pipelines |
 | [Running chaos engineering through the pipeline](https://edwardsuarez.com/portfolio-4.html) — Pragma / Bancolombia | Azure Pipelines, Chaos Monkey, AWS |
 | [Moving on-premises workloads to AWS](https://edwardsuarez.com/portfolio-1.html) — SETI | AWS, VPC, Active Directory |
